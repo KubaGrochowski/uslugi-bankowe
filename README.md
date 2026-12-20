@@ -15,13 +15,12 @@ Dopóki `FORM_ENDPOINT` zawiera `TWOJE_ID`, formularz informuje, że zgłoszenie
 
 | Placeholder | Na co zmienić |
 | --- | --- |
-| `kontakt@example.pl` | e-mail (zamień przed domeną) |
 | `kubagrochowski.github.io/posrednik-kredytowy` | własna domena, gdy ją podłączysz |
-| `[Nazwa działalności]`, `[NIP]`, `[ulica i numer]`, `[kod pocztowy]` | dane firmy |
-| `[nr KNF]` | numer w rejestrze KNF |
 | `[okres przechowywania]` | polityka prywatności, np. 12 miesięcy |
-| `Przykładowy Bank` | jak `BANK_NAME`; tekst widoczny bez JavaScriptu |
+| `ING Bank Śląski S.A.` | jak `BANK_NAME`; tekst widoczny bez JavaScriptu |
 | `9:00–17:00` i `Mo-Fr 09:00-17:00` | godziny pracy (strona i dane strukturalne) |
+
+Dane firmy są już wpisane: Tomasz Suski - Usługi Bankowe, NIP 525-249-19-22, e-mail tomasz.suski@przedstawiciel.ing.pl. Strona celowo nie podaje adresu ani numeru KNF (według klienta nie jest wymagany).
 
 ## 3. Zdjęcie w folderze `img`
 

@@ -1,5 +1,5 @@
 /* ---------- Ustawienia do podmiany ---------- */
-const BANK_NAME = 'Przykładowy Bank';
+const BANK_NAME = 'ING Bank Śląski S.A.';
 const FORM_ENDPOINT = 'https://formspree.io/f/TWOJE_ID';
 
 /* ---------- Dane wspólne dla wszystkich podstron ---------- */

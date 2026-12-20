@@ -182,7 +182,7 @@ h1 span + span b { color: var(--lime); animation-delay: .42s; }
 .places a:hover .klapka { transform: rotateX(180deg) scaleY(.7); }
 .places li:hover .map { animation: hop .6s; }
 .places b { display: block; font: 400 24px/1.25 var(--head); text-transform: uppercase; }
-.places a[href^=mailto] b { text-transform: none; }
+.places a[href^=mailto] b { text-transform: none; font-size: clamp(19px, 5.4vw, 24px); overflow-wrap: normal; }
 .places small { display: block; font: 500 13px/1.45 var(--mono); color: var(--soft); }
 
 .formbox { background: #fff; color: var(--ink); border-radius: 22px; padding: clamp(22px, 3vw, 42px); }
