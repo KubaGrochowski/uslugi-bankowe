@@ -39,11 +39,15 @@ Dane firmy są już wpisane: Tomasz Suski - Usługi Bankowe, NIP 525-249-19-22, 
 
 Przycisk pauzy zatrzymuje ruch tła. Gdy ktoś ma w systemie wyłączone animacje, strona jest nieruchoma i w pełni czytelna.
 
-Po zmianie `style.css` lub plików `.js` podbij numer `?v=` w linkach w `index.html` i w obu politykach. Wtedy przeglądarki od razu pobiorą nowe pliki zamiast trzymać stare przez 10 minut.
+Po zmianie `style.css` lub plików `.js` podbij numer `?v=` w linkach w `index.html` i w `polityka-prywatnosci.html`. Wtedy przeglądarki od razu pobiorą nowe pliki zamiast trzymać stare przez 10 minut.
 
-## 5. Przed publikacją
+## 5. Fonty
 
-- Sprawdź tekst „O mnie” i obie polityki. To wzory, polityki powinien przejrzeć prawnik.
+Anton, Onest i IBM Plex Mono leżą w folderze `fonts` (tylko znaki łacińskie z polskimi), podłączone w `style.css`. Strona nie łączy się z Google Fonts. Licencja: `fonts/OFL.txt`.
+
+## 6. Przed publikacją
+
+- Sprawdź tekst „O mnie” i politykę prywatności (zawiera też informację o cookies). To wzór, powinien go przejrzeć prawnik.
 - Wyślij zgłoszenie testowe i sprawdź skrzynkę, także spam.
 - Strona działa na GitHub Pages: https://kubagrochowski.github.io/uslugi-bankowe/
 - Na razie jest ukryta przed Google. Po uzupełnieniu danych zmień w `index.html` `noindex, follow` na `index, follow, max-image-preview:large`.
