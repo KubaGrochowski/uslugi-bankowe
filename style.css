@@ -75,14 +75,14 @@ h2 { font-size: clamp(36px, 4.4vw, 60px); }
 .burger[aria-expanded=true] i:nth-child(1) { transform: translateY(6px) rotate(45deg); }
 .burger[aria-expanded=true] i:nth-child(2) { opacity: 0; }
 .burger[aria-expanded=true] i:nth-child(3) { transform: translateY(-6px) rotate(-45deg); }
-/* Pasek przewijania: szaro-zielony */
+/* Pasek przewijania: ciemny, zielony suwak */
 ::-webkit-scrollbar { width: 14px; height: 14px; }
-::-webkit-scrollbar-track { background: #d3ddd6; }
-::-webkit-scrollbar-thumb { background: #5f8069; border: 3px solid #d3ddd6; border-radius: 999px; min-height: 48px; }
-::-webkit-scrollbar-thumb:hover, ::-webkit-scrollbar-thumb:active { background: var(--green); }
-::-webkit-scrollbar-corner { background: #d3ddd6; }
+::-webkit-scrollbar-track { background: #0c0f0d; }
+::-webkit-scrollbar-thumb { background: var(--green); border: 3px solid #0c0f0d; border-radius: 999px; min-height: 48px; }
+::-webkit-scrollbar-thumb:hover, ::-webkit-scrollbar-thumb:active { background: var(--lime); }
+::-webkit-scrollbar-corner { background: #0c0f0d; }
 @supports not selector(::-webkit-scrollbar) {
-  html { scrollbar-color: #5f8069 #d3ddd6; }
+  html { scrollbar-color: #0a8040 #0c0f0d; }
 }
 
 /* ---------- Ekran startowy ---------- */
