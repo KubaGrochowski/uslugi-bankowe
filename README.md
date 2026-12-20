@@ -1,4 +1,4 @@
-# Strona pośrednika kredytowego
+# Strona: Tomasz Suski - Usługi Bankowe
 
 Statyczna strona: wgraj pliki na dowolny hosting (bez `.claude`, `propozycje` i `README.md`).
 
