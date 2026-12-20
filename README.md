@@ -39,6 +39,8 @@ Dane firmy są już wpisane: Tomasz Suski - Usługi Bankowe, NIP 525-249-19-22, 
 
 Przycisk pauzy zatrzymuje ruch tła. Gdy ktoś ma w systemie wyłączone animacje, strona jest nieruchoma i w pełni czytelna.
 
+Po zmianie `style.css` lub plików `.js` podbij numer `?v=` w linkach w `index.html` i w obu politykach. Wtedy przeglądarki od razu pobiorą nowe pliki zamiast trzymać stare przez 10 minut.
+
 ## 5. Przed publikacją
 
 - Sprawdź tekst „O mnie” i obie polityki. To wzory, polityki powinien przejrzeć prawnik.
