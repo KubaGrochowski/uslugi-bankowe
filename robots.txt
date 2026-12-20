@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://kubagrochowski.github.io/posrednik-kredytowy/sitemap.xml
+Sitemap: https://kubagrochowski.github.io/uslugi-bankowe/sitemap.xml

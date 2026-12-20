@@ -5,7 +5,7 @@
   const CALM = matchMedia('(prefers-reduced-motion: reduce)').matches;
   const $ = (id) => document.getElementById(id);
 
-  /* ---------- Nagłówek, aktywna pozycja menu, pasek postępu ---------- */
+  /* ---------- Nagłówek i aktywna pozycja menu ---------- */
   const header = document.querySelector('.top');
   const menu = $('menu');
   const marks = [...menu.querySelectorAll('a')].map((link) => [link, document.querySelector(link.hash)]);
@@ -41,7 +41,6 @@
   const onScroll = () => {
     const view = innerHeight;
     header.classList.toggle('on', scrollY > 40 || menu.classList.contains('open'));
-    $('postep').style.transform = `scaleY(${scrollY / Math.max(1, root.scrollHeight - view)})`;
     let active = marks[0][0];
     marks.forEach(([link, section]) => { if (section.getBoundingClientRect().top < view * 0.4) active = link; });
     marks.forEach(([link]) => {

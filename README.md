@@ -15,7 +15,7 @@ Dopóki `FORM_ENDPOINT` zawiera `TWOJE_ID`, formularz informuje, że zgłoszenie
 
 | Placeholder | Na co zmienić |
 | --- | --- |
-| `kubagrochowski.github.io/posrednik-kredytowy` | własna domena, gdy ją podłączysz |
+| `kubagrochowski.github.io/uslugi-bankowe` | własna domena, gdy ją podłączysz |
 | `[okres przechowywania]` | polityka prywatności, np. 12 miesięcy |
 | `ING Bank Śląski S.A.` | jak `BANK_NAME`; tekst widoczny bez JavaScriptu |
 | `9:00–17:00` i `Mo-Fr 09:00-17:00` | godziny pracy (strona i dane strukturalne) |
@@ -43,6 +43,6 @@ Przycisk pauzy zatrzymuje ruch tła. Gdy ktoś ma w systemie wyłączone animacj
 
 - Sprawdź tekst „O mnie” i obie polityki. To wzory, polityki powinien przejrzeć prawnik.
 - Wyślij zgłoszenie testowe i sprawdź skrzynkę, także spam.
-- Strona działa na GitHub Pages: https://kubagrochowski.github.io/posrednik-kredytowy/
+- Strona działa na GitHub Pages: https://kubagrochowski.github.io/uslugi-bankowe/
 - Na razie jest ukryta przed Google. Po uzupełnieniu danych zmień w `index.html` `noindex, follow` na `index, follow, max-image-preview:large`.
 - Po publikacji zgłoś `sitemap.xml` w Google Search Console.
