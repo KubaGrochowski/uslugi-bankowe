@@ -1,17 +1,28 @@
 # Strona: Tomasz Suski - Usługi Bankowe
 
-Statyczna strona: wgraj pliki na dowolny hosting (bez `.claude`, `propozycje` i `README.md`).
+Strona statyczna z jednym skryptem PHP do formularza. Wgraj pliki na hosting z PHP (bez `.claude`, `propozycje`, `README.md` i `konfiguracja.przyklad.php`), a do tego ręcznie `konfiguracja.php` (punkt 2).
 
 ## 1. Stałe w `script.js`
 
 | Stała | Na co zmienić |
 | --- | --- |
 | `BANK_NAME` | nazwa banku w mianowniku; wstawia się wszędzie na stronie |
-| `FORM_ENDPOINT` | adres formularza, np. `https://formspree.io/f/abcd1234` |
+| `FORM_ENDPOINT` | skrypt formularza, `wyslij.php`; zwykle nie trzeba zmieniać |
 
-Dopóki `FORM_ENDPOINT` zawiera `TWOJE_ID`, formularz informuje, że zgłoszenie nie zostało wysłane.
+Na GitHub Pages PHP nie działa, więc tam formularz tylko informuje, że to wersja podglądowa i nic nie wysłał.
 
-## 2. „Znajdź i zamień” w całym folderze
+## 2. Formularz: `wyslij.php` i `konfiguracja.php`
+
+1. Skopiuj `konfiguracja.przyklad.php` jako `konfiguracja.php` i wpisz:
+   - `odbiorca`: adres, na który mają przychodzić zgłoszenia (nie jest widoczny na stronie),
+   - `nadawca`: adres w domenie strony, np. `formularz@twojadomena.pl`; najlepiej załóż taką skrzynkę na hostingu, inaczej maile mogą trafiać do spamu.
+2. Wgraj `konfiguracja.php` na serwer obok `wyslij.php`. Ten plik jest w `.gitignore` i nie trafia do repozytorium, bo repozytorium jest publiczne.
+3. Na hostingu sprawdź, czy domena ma ustawiony rekord SPF (zwykle hosting robi to sam).
+4. Wyślij zgłoszenie testowe. W skrzynce „Odpowiedz” trafia od razu do osoby z formularza.
+
+Skrypt sprawdza pola tak samo jak strona, odrzuca boty (ukryte pole) i przyjmuje najwyżej 5 zgłoszeń z jednego adresu IP w ciągu 10 minut (`limit` w konfiguracji).
+
+## 3. „Znajdź i zamień” w całym folderze
 
 | Placeholder | Na co zmienić |
 | --- | --- |
@@ -20,9 +31,9 @@ Dopóki `FORM_ENDPOINT` zawiera `TWOJE_ID`, formularz informuje, że zgłoszenie
 | `ING Bank Śląski S.A.` | jak `BANK_NAME`; tekst widoczny bez JavaScriptu |
 | `9:00–17:00` i `Mo-Fr 09:00-17:00` | godziny pracy (strona i dane strukturalne) |
 
-Dane firmy są już wpisane: Tomasz Suski - Usługi Bankowe, NIP 525-249-19-22, e-mail tomasz.suski@przedstawiciel.ing.pl. Strona celowo nie podaje adresu ani numeru KNF (według klienta nie jest wymagany).
+Dane firmy są już wpisane: Tomasz Suski - Usługi Bankowe, NIP 525-249-19-22. Strona celowo nie podaje adresu e-mail (kontakt telefonem albo przez formularz), adresu ani numeru KNF (według klienta nie jest wymagany).
 
-## 3. Zdjęcie w folderze `img`
+## 4. Zdjęcie w folderze `img`
 
 | Plik | Wymiary |
 | --- | --- |
@@ -30,7 +41,7 @@ Dane firmy są już wpisane: Tomasz Suski - Usługi Bankowe, NIP 525-249-19-22, 
 
 `og.png` nie zawiera danych klienta i może zostać.
 
-## 4. Animacje
+## 5. Animacje
 
 | Plik | Co robi |
 | --- | --- |
@@ -41,11 +52,22 @@ Przycisk pauzy zatrzymuje ruch tła. Gdy ktoś ma w systemie wyłączone animacj
 
 Po zmianie `style.css` lub plików `.js` podbij numer `?v=` w linkach w `index.html` i w `polityka-prywatnosci.html`. Wtedy przeglądarki od razu pobiorą nowe pliki zamiast trzymać stare przez 10 minut.
 
-## 5. Fonty
+## 6. Fonty
 
 Anton, Onest i IBM Plex Mono leżą w folderze `fonts` (tylko znaki łacińskie z polskimi), podłączone w `style.css`. Strona nie łączy się z Google Fonts. Licencja: `fonts/OFL.txt`.
 
-## 6. Przed publikacją
+## 7. SEO
+
+- Tytuł, opis i nagłówek H1 celują w frazy „kredyt dla wspólnoty mieszkaniowej” i „kredyt na remont wspólnoty”.
+- Dane strukturalne (JSON-LD w `index.html`): WebSite, FinancialService, Person i FAQPage. Pytania w sekcji „Najczęstsze pytania” i w FAQPage muszą mieć tę samą treść: zmieniasz jedno, zmień drugie.
+- Po przeniesieniu na własną domenę:
+  1. Podmień adres github.io w `index.html`, `polityka-prywatnosci.html`, `sitemap.xml` i `robots.txt`.
+  2. Zmień w `index.html` `noindex, follow` na `index, follow, max-image-preview:large`.
+  3. Dodaj domenę w Google Search Console i zgłoś `sitemap.xml`.
+  4. Załóż profil firmy w Google (Google Business Profile) jako firma działająca w terenie, bez adresu: Warszawa i cała Polska, kategoria związana z usługami finansowymi, telefon i adres strony. To najważniejsze dla wyników lokalnych.
+  5. Proś zadowolonych klientów o opinie w profilu Google. Nie wpisuj opinii na stronę, dopóki nie są prawdziwe.
+
+## 8. Przed publikacją
 
 - Sprawdź tekst „O mnie” i politykę prywatności (zawiera też informację o cookies). To wzór, powinien go przejrzeć prawnik.
 - Wyślij zgłoszenie testowe i sprawdź skrzynkę, także spam.

@@ -1,4 +1,5 @@
 User-agent: *
 Allow: /
+Disallow: /wyslij.php
 
 Sitemap: https://kubagrochowski.github.io/uslugi-bankowe/sitemap.xml

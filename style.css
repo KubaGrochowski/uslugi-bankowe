@@ -183,6 +183,23 @@ h1 span + span b { color: var(--lime); animation-delay: .42s; }
 .five li:hover::before { transform: none; }
 .five li:hover :is(b, span) { color: #fff; }
 
+/* ---------- Najczęstsze pytania ---------- */
+.faq { display: grid; gap: 12px; max-width: 860px; margin-inline: auto; }
+.faq details { background: #fff; border: 1px solid var(--line); border-radius: 16px; transition: border-color .2s; }
+.faq details:hover, .faq details[open] { border-color: var(--green); }
+.faq summary { display: flex; align-items: center; justify-content: space-between; gap: 18px; padding: 20px 24px; cursor: pointer; list-style: none; border-radius: 16px; }
+.faq summary::-webkit-details-marker { display: none; }
+.faq summary::after { content: ""; flex: none; width: 34px; height: 34px; border-radius: 50%; background: var(--mist) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='14' height='14' viewBox='0 0 14 14'%3E%3Cpath d='M7 1v12M1 7h12' stroke='%230a8040' stroke-width='2'/%3E%3C/svg%3E") center no-repeat; transition: transform .3s var(--out), background-color .2s; }
+.faq details[open] summary::after { transform: rotate(45deg); background-color: #dcefe3; }
+.faq summary:focus-visible { outline: 3px solid var(--ink); outline-offset: 2px; }
+.faq h3 { font: 600 18px/1.4 Onest, "Segoe UI", system-ui, sans-serif; text-transform: none; letter-spacing: 0; }
+.faq details p { padding: 0 24px 22px; color: var(--muted); max-width: 70ch; }
+@media (max-width: 520px) {
+  .faq summary { padding: 18px 18px; }
+  .faq h3 { font-size: 16px; }
+  .faq details p { padding: 0 18px 20px; }
+}
+
 /* ---------- Kontakt ---------- */
 .contact-bg { background: radial-gradient(circle at 88% 12%, #0c4a2a, transparent 46%) var(--ink); padding-bottom: clamp(56px, 6vw, 84px); }
 .contact { display: grid; grid-template-columns: 1fr minmax(0, 590px); gap: clamp(44px, 6vw, 88px); align-items: start; }
@@ -198,7 +215,6 @@ h1 span + span b { color: var(--lime); animation-delay: .42s; }
 .places a:hover .klapka { transform: rotateX(180deg) scaleY(.7); }
 .places li:hover .map { animation: hop .6s; }
 .places b { display: block; font: 400 24px/1.25 var(--head); text-transform: uppercase; }
-.places a[href^=mailto] b { text-transform: none; font-size: clamp(19px, 5.4vw, 24px); overflow-wrap: normal; }
 .places small { display: block; font: 500 13px/1.45 var(--mono); color: var(--soft); }
 
 .formbox { background: #fff; color: var(--ink); border-radius: 22px; padding: clamp(22px, 3vw, 42px); }

@@ -1,6 +1,7 @@
 /* ---------- Ustawienia do podmiany ---------- */
 const BANK_NAME = 'ING Bank Śląski S.A.';
-const FORM_ENDPOINT = 'https://formspree.io/f/TWOJE_ID';
+// Skrypt PHP na serwerze strony; adres odbiorcy jest w konfiguracja.php
+const FORM_ENDPOINT = 'wyslij.php';
 
 /* ---------- Dane wspólne dla wszystkich podstron ---------- */
 document.querySelectorAll('[data-bank]').forEach((el) => { el.textContent = BANK_NAME; });
@@ -110,25 +111,27 @@ function initForm() {
       return;
     }
 
-    if (FORM_ENDPOINT.includes('TWOJE_ID')) {
-      say(`Formularz nie jest jeszcze podłączony i zgłoszenie nie zostało wysłane. Zadzwoń: ${phone}.`);
+    // GitHub Pages nie uruchamia PHP: tam formularz tylko informuje, że nic nie wysłał
+    if (location.hostname.endsWith('github.io')) {
+      say(`To wersja podglądowa strony, formularz zacznie działać na docelowym serwerze. Zgłoszenie nie zostało wysłane. Zadzwoń: ${phone}.`);
       return;
     }
 
     const data = new FormData(form);
-    data.set('_subject', 'Nowe zgłoszenie ze strony');
     if (fields.kwota.value && !fields.kwota.disabled) data.set('kwota', `${fields.kwota.value} zł`);
 
     button.disabled = true;
     button.textContent = 'Wysyłam…';
     try {
       const response = await fetch(FORM_ENDPOINT, { method: 'POST', body: data, headers: { Accept: 'application/json' } });
-      if (!response.ok) throw new Error(`HTTP ${response.status}`);
+      const result = await response.json().catch(() => ({}));
+      if (!response.ok || !result.ok) throw Object.assign(new Error(`HTTP ${response.status}`), { reason: result.blad });
       form.hidden = true;
       done.hidden = false;
       done.focus();
-    } catch {
-      say(`Nie udało się wysłać zgłoszenia. Spróbuj ponownie albo zadzwoń: ${phone}.`);
+    } catch (error) {
+      const reason = error.reason ? ` ${error.reason}` : '';
+      say(`Nie udało się wysłać zgłoszenia.${reason} Spróbuj ponownie albo zadzwoń: ${phone}.`);
     } finally {
       button.disabled = false;
       button.textContent = 'Wyślij zgłoszenie';
