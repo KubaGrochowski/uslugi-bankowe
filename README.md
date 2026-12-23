@@ -59,7 +59,7 @@ Anton, Onest i IBM Plex Mono leżą w folderze `fonts` (tylko znaki łacińskie 
 ## 7. SEO
 
 - Tytuł, opis i nagłówek H1 celują w frazy „kredyt dla wspólnoty mieszkaniowej” i „kredyt na remont wspólnoty”.
-- Dane strukturalne (JSON-LD w `index.html`): WebSite, FinancialService, Person i FAQPage. Pytania w sekcji „Najczęstsze pytania” i w FAQPage muszą mieć tę samą treść: zmieniasz jedno, zmień drugie.
+- Dane strukturalne (JSON-LD w `index.html`): WebSite, FinancialService i Person.
 - Po przeniesieniu na własną domenę:
   1. Podmień adres github.io w `index.html`, `polityka-prywatnosci.html`, `sitemap.xml` i `robots.txt`.
   2. Zmień w `index.html` `noindex, follow` na `index, follow, max-image-preview:large`.
