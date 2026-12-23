@@ -27,7 +27,6 @@ Skrypt sprawdza pola tak samo jak strona, odrzuca boty (ukryte pole) i przyjmuje
 | Placeholder | Na co zmienić |
 | --- | --- |
 | `kubagrochowski.github.io/uslugi-bankowe` | własna domena, gdy ją podłączysz |
-| `[okres przechowywania]` | polityka prywatności, np. 12 miesięcy |
 | `ING Bank Śląski S.A.` | jak `BANK_NAME`; tekst widoczny bez JavaScriptu |
 | `9:00–17:00` i `Mo-Fr 09:00-17:00` | godziny pracy (strona i dane strukturalne) |
 
