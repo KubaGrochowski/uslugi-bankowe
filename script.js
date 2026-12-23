@@ -69,11 +69,22 @@ function initForm() {
 
   form.noValidate = true;
 
+  // Przy temacie „Rachunek” (03) pole kwoty kredytu jest ukryte i nie jest wysyłane
+  const amountField = document.getElementById('pole-kwota');
+  const syncAmount = () => {
+    const account = fields.oferta.value.startsWith('03');
+    amountField.hidden = account;
+    fields.kwota.disabled = account;
+  };
+  form.querySelectorAll('[name=oferta]').forEach((radio) => radio.addEventListener('change', syncAmount));
+  syncAmount();
+
   // „Wybieram tę ofertę” zaznacza kafelek, a przewija zwykły link do #kontakt
   document.querySelectorAll('[data-offer]').forEach((link) => {
     link.addEventListener('click', () => {
       form.querySelector(`[data-no="${link.dataset.offer}"]`).checked = true;
       check('oferta');
+      syncAmount();
     });
   });
 
@@ -106,7 +117,7 @@ function initForm() {
 
     const data = new FormData(form);
     data.set('_subject', 'Nowe zgłoszenie ze strony');
-    if (fields.kwota.value) data.set('kwota', `${fields.kwota.value} zł`);
+    if (fields.kwota.value && !fields.kwota.disabled) data.set('kwota', `${fields.kwota.value} zł`);
 
     button.disabled = true;
     button.textContent = 'Wysyłam…';
