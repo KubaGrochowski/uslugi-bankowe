@@ -6,6 +6,5 @@
 
 - [Strona główna](https://kubagrochowski.github.io/uslugi-bankowe/): oferta, o mnie, przebieg współpracy, kontakt
 - [Kredyt na remont wspólnoty mieszkaniowej](https://kubagrochowski.github.io/uslugi-bankowe/kredyt-na-remont-wspolnoty.html): Pomagam wspólnotom uzyskać kredyt inwestycyjny w ING Banku Śląskim: od policzenia zdolności po podpisanie umowy.
-- [Refinansowanie kredytu wspólnoty mieszkaniowej](https://kubagrochowski.github.io/uslugi-bankowe/refinansowanie-kredytu-wspolnoty.html): Sprawdzę, czy przeniesienie kredytu wspólnoty do ING się opłaca, i przeprowadzę Cię przez całą zmianę.
-- [Rachunek bankowy dla wspólnoty mieszkaniowej](https://kubagrochowski.github.io/uslugi-bankowe/rachunek-dla-wspolnoty.html): Pomogę założyć rachunek dla wspólnoty w ING albo przenieść go z innego banku.
-- [Płatności masowe dla wspólnoty mieszkaniowej](https://kubagrochowski.github.io/uslugi-bankowe/platnosci-masowe-dla-wspolnoty.html): Gdy wpłat jest dużo, płatności masowe porządkują rozliczenia. Pomogę uruchomić tę usługę w ING.
+- [Refinansowanie kredytu wspólnoty mieszkaniowej](https://kubagrochowski.github.io/uslugi-bankowe/refinansowanie-kredytu-wspolnoty.html): Policzymy, ile wspólnota może zyskać na przeniesieniu kredytów z innego banku do ING.
+- [Rachunek dla wspólnoty mieszkaniowej](https://kubagrochowski.github.io/uslugi-bankowe/rachunek-dla-wspolnoty.html): Pomogę założyć wspólnocie rachunek w ING Banku Śląskim, także oszczędnościowy, i omówię płatności masowe.

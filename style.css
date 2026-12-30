@@ -290,6 +290,8 @@ legend, .field > label { display: block; font-weight: 600; margin-bottom: 7px; }
 .faq details p { padding: 0 0 22px; color: var(--muted); }
 .faq details[open] p { animation: odpowiedz .45s var(--out); }
 @keyframes odpowiedz { from { opacity: 0; transform: translateY(-8px); } }
+.kto { padding-left: 22px; border-left: 4px solid var(--lime); }
+.kto .data { margin-top: 6px; color: var(--muted); font-size: 15px; }
 .cta { padding: clamp(30px, 4.4vw, 54px); border-radius: 26px; background: radial-gradient(circle at 100% 0, #0c4a2a, transparent 60%) var(--ink); }
 .cta p { color: var(--soft); }
 .cta .acts { margin-top: 26px; }

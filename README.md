@@ -61,14 +61,14 @@ Anton, Onest i IBM Plex Mono leżą w folderze `fonts` (tylko znaki łacińskie 
 - Dane strukturalne (JSON-LD w `index.html`): WebSite, FinancialService i Person.
 - Po przeniesieniu na własną domenę:
   1. Podmień adres github.io we wszystkich plikach `.html` oraz w `sitemap.xml`, `robots.txt` i `llms.txt` („Znajdź i zamień” w całym folderze).
-  2. Zmień w `index.html` i w czterech poradnikach `noindex, follow` na `index, follow, max-image-preview:large`.
+  2. Zmień w `index.html` i w trzech poradnikach `noindex, follow` na `index, follow, max-image-preview:large`.
   3. Dodaj domenę w Google Search Console i zgłoś `sitemap.xml`.
   4. Załóż profil firmy w Google (Google Business Profile) jako firma działająca w terenie, bez adresu: Warszawa i cała Polska, kategoria związana z usługami finansowymi, telefon i adres strony. To najważniejsze dla wyników lokalnych.
   5. Proś zadowolonych klientów o opinie w profilu Google. Nie wpisuj opinii na stronę, dopóki nie są prawdziwe.
 
 ## 8. Poradniki (podstrony)
 
-Cztery podstrony pod konkretne wyszukiwania: `kredyt-na-remont-wspolnoty.html`, `refinansowanie-kredytu-wspolnoty.html`, `rachunek-dla-wspolnoty.html` i `platnosci-masowe-dla-wspolnoty.html`. Każda ma krótkie „W skrócie”, najczęstsze pytania (też w danych strukturalnych FAQPage, które chętnie cytują wyszukiwarki i AI) i przycisk do formularza, który od razu zaznacza właściwy temat (`./?temat=01#kontakt`). Linki do nich są pod ofertą i w stopce. Treści warto dać Tomkowi do przeczytania, bo opisują jego pracę.
+Trzy podstrony: `kredyt-na-remont-wspolnoty.html`, `refinansowanie-kredytu-wspolnoty.html` i `rachunek-dla-wspolnoty.html` (z płatnościami masowymi). Zawierają wyłącznie informacje z tekstów Tomka na stronie głównej. Nowe szczegóły (dokumenty, uchwały, limity) dopisuj dopiero po jego potwierdzeniu. Przycisk formularza od razu zaznacza temat (`./?temat=01#kontakt`).
 
 `llms.txt` to krótki opis strony dla asystentów AI.
 
