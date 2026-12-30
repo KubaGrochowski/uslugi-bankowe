@@ -89,6 +89,11 @@ function initForm() {
     });
   });
 
+  // Link z poradnika: ./?temat=02#kontakt zaznacza od razu właściwy kafelek
+  const temat = new URLSearchParams(location.search).get('temat');
+  const kafelek = temat && form.querySelector(`[data-no="${CSS.escape(temat)}"]`);
+  if (kafelek) { kafelek.checked = true; syncAmount(); }
+
   // Sprawdzamy po wyjściu z wypełnionego pola, a błąd znika od razu po poprawce
   form.addEventListener('focusout', ({ target }) => {
     if (rules[target.name] && !isChoice(target) && target.value) check(target.name);

@@ -1,0 +1,11 @@
+# Tomasz Suski - Usługi Bankowe
+
+> Pomoc dla wspólnot mieszkaniowych w całej Polsce: kredyt inwestycyjny na remont (w ING bez faktur i umowy z wykonawcą), refinansowanie i konsolidacja kredytów, rachunki i płatności masowe. Współpraca z ING Bankiem Śląskim S.A. Usługa bezpłatna dla wspólnoty. Telefon: 531 662 974, pon.–pt. 9:00–17:00.
+
+## Strony
+
+- [Strona główna](https://kubagrochowski.github.io/uslugi-bankowe/): oferta, o mnie, przebieg współpracy, kontakt
+- [Kredyt na remont wspólnoty mieszkaniowej](https://kubagrochowski.github.io/uslugi-bankowe/kredyt-na-remont-wspolnoty.html): Pomagam wspólnotom uzyskać kredyt inwestycyjny w ING Banku Śląskim: od policzenia zdolności po podpisanie umowy.
+- [Refinansowanie kredytu wspólnoty mieszkaniowej](https://kubagrochowski.github.io/uslugi-bankowe/refinansowanie-kredytu-wspolnoty.html): Sprawdzę, czy przeniesienie kredytu wspólnoty do ING się opłaca, i przeprowadzę Cię przez całą zmianę.
+- [Rachunek bankowy dla wspólnoty mieszkaniowej](https://kubagrochowski.github.io/uslugi-bankowe/rachunek-dla-wspolnoty.html): Pomogę założyć rachunek dla wspólnoty w ING albo przenieść go z innego banku.
+- [Płatności masowe dla wspólnoty mieszkaniowej](https://kubagrochowski.github.io/uslugi-bankowe/platnosci-masowe-dla-wspolnoty.html): Gdy wpłat jest dużo, płatności masowe porządkują rozliczenia. Pomogę uruchomić tę usługę w ING.
